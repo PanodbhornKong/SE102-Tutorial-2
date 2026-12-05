@@ -1,8 +1,8 @@
 # SE102-Tutorial-2
-# Panodbhorn Kongsanguansuk
-# 690755904
-# "I wrote this code myself and did not use generative AI to produce any part of it."
 # Tutorial #2: Static Array with Linear Search
+## Panodbhorn Kongsanguansuk
+## 690755904
+## "I wrote this code myself and did not use generative AI to produce any part of it."
 This program ('Tutorial2.java') reads 'data.csv' (50 lines, two decimal numbers per line separated by a comma) into 2 static arrays, then:
 1. Reads the file and prints how many rows were read.
 2. Prints the sum of each column.
